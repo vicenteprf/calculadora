@@ -5,6 +5,7 @@
 }
 
 body {
+  background-color: #000633;
   font-family: "Montserrat", sans-serif;
 }
 
@@ -21,7 +22,7 @@ button {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background: #9d7bee;
+  background: #4111b1;
   padding: 50px;
   color: white;
   text-align: center;
